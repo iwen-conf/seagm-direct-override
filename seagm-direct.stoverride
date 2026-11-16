@@ -1,0 +1,12 @@
+name: SEAGM 直连分流
+desc: |-
+  访问 member.seagm.com / seagm.com 及其 CDN 资源时直连（DIRECT），不走代理。
+  Stash 里请用 jsDelivr 文件地址导入，不要填 link.stash.ws。
+author: iwen-conf
+homepage: https://github.com/iwen-conf/seagm-direct-override
+category: 分流
+
+rules:
+  - DOMAIN-SUFFIX,seagm.com,DIRECT
+  - DOMAIN-SUFFIX,seagmcdn.com,DIRECT
+  - DOMAIN-SUFFIX,seagm.io,DIRECT
