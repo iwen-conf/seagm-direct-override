@@ -33,6 +33,7 @@ https://raw.githubusercontent.com/iwen-conf/seagm-direct-override/main/seagm-dir
 ## 覆写内容
 
 - **分类**：`category: 分流`（在 Stash 覆写列表中自动归入「分流」分组）
+- **图标**：覆写列表使用 [SEAGM 官方 apple-touch-icon](https://cdn.jsdelivr.net/gh/iwen-conf/seagm-direct-override@main/icon.png)
 - **前置直连规则**（插入到现有订阅 `rules` 最前面，优先于订阅自带规则）：
   - `DOMAIN-SUFFIX,seagm.com,DIRECT`（覆盖 `member.seagm.com`、`www.seagm.com`、`seagm.com` 等）
   - `DOMAIN-SUFFIX,seagmcdn.com,DIRECT`（覆盖 `seagm-media.seagmcdn.com` 等静态资源 CDN）

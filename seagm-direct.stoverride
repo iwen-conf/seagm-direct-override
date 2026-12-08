@@ -4,6 +4,7 @@ desc: |-
   Stash 里请用 jsDelivr 文件地址导入，不要填 link.stash.ws。
 author: iwen-conf
 homepage: https://github.com/iwen-conf/seagm-direct-override
+icon: https://cdn.jsdelivr.net/gh/iwen-conf/seagm-direct-override@main/icon.png
 category: 分流
 
 rules:
